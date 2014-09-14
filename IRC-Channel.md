@@ -6,4 +6,4 @@ After clicking on the Connect button you will see the #padre IRC channel. First 
 
 After asking a question please be patient as the people might be busy doing other things so it can take some time till someone responds.
 
-The **#padre** channel is being logged. You can see the history here. Specifically visit the log of [today](http://irclog.perlgeek.de/padre/today). 
+The **#padre** channel is being logged. You can see the [history](http://irclog.perlgeek.de/padre). Specifically visit the log of [today](http://irclog.perlgeek.de/padre/today). 
